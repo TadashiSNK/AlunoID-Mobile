@@ -10,16 +10,16 @@ export const css = StyleSheet.create({
         justifyContent: "center",
     },
     safeArea:{
-        backgroundColor: "pink",
+        backgroundColor: "#3DC2FF",
+        backgroundColor: "white",
         width: width,
         height: height,
     },
     quadrado:{
-        backgroundColor: "orange",
-        height: 100,
-        width: "60%",
-        height: 370,
-        borderRadius: 15,
+        backgroundColor: "white",
+        height: "100%",
+        width: width,
+        borderRadius: 8,
     },
     input:{
         textAlign: "center",
